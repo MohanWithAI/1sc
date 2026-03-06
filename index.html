@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Polaris Solar Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<img src="logo.png" class="logo">
+</header>
+
+<section class="hero">
+
+<div class="hero-box">
+
+<h1>Design Your Solar System in 30 Seconds</h1>
+
+<p>Calculate your solar savings with government subsidy</p>
+
+<a href="#calculator">
+<button class="start-btn">Start Solar Calculator</button>
+</a>
+
+</div>
+
+</section>
+
+
+<section class="problem">
+
+<h2>Electricity Bills Are Increasing Every Year</h2>
+
+<p>
+Many homes in Tamil Nadu pay ₹3000 – ₹8000 every month.
+Over 25 years this can cost more than ₹15,00,000.
+</p>
+
+</section>
+
+
+<section id="calculator" class="calculator">
+
+<div class="left">
+
+<h3>Select Your Location</h3>
+
+<select id="location">
+
+<option>Chennai</option>
+<option>Chengalpattu</option>
+<option>Kanchipuram</option>
+<option>Thiruvallur</option>
+
+</select>
+
+
+<h3>Electricity Bill</h3>
+
+<input type="range" min="500" max="10000" step="100" value="2000" id="billSlider">
+
+<div class="bill">
+
+₹ <span id="billValue">2000</span>
+
+</div>
+
+<p>Estimated Units: <span id="units">0</span></p>
+
+<input id="name" placeholder="Your Name">
+
+<input id="phone" placeholder="Phone Number">
+
+<button onclick="calculateSolar()">Show Solar Estimate</button>
+
+</div>
+
+
+<div class="right">
+
+<h2>Your Solar System</h2>
+
+<p>System Size</p>
+<h3 id="kw">0 kW</h3>
+
+<p>Total Cost</p>
+<h3 id="cost">₹0</h3>
+
+<p>Subsidy</p>
+<h3 id="subsidy">₹0</h3>
+
+<p>25 Year Savings</p>
+<h3 id="savings">₹0</h3>
+
+<p>Payback</p>
+<h3 id="payback">0 Years</h3>
+
+</div>
+
+</section>
+
+
+<section class="videos">
+
+<h2>Why Solar is the Future</h2>
+
+<div class="video-grid">
+
+<iframe src="https://www.youtube.com/embed/Pjc1Bjv_RXU" allowfullscreen></iframe>
+
+<iframe src="https://www.youtube.com/embed/jKcmqivOynA" allowfullscreen></iframe>
+
+<iframe src="https://www.youtube.com/embed/omErPt10AKo" allowfullscreen></iframe>
+
+</div>
+
+</section>
+
+
+<section class="cta">
+
+<h2>Start Saving With Solar Today</h2>
+
+<a href="tel:9884098808">
+<button class="call-btn">Call 9884098808</button>
+</a>
+
+</section>
+
+
+<a href="https://wa.me/91988409888" class="whatsapp">WhatsApp</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
